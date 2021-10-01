@@ -2,19 +2,32 @@
 
 # Concurrent Extensions
 
-## CompletableFuture
+## CompletableFuture<T>
 
-### CompletableFuture<T>.getResult
+### getResult
 
 # Crypto Extensions
 
 ## ByteArray
 
-### fun ByteArray.hashWithSHA256()
+### hashWithSHA256
 
-### fun ByteArray.hashWithMD5()
+```kotlin
+//Code
+val byteArray = 
 
-### fun ByteArray.hash(algorithm: String)
+//Result
+```
+
+### hashWithMD5
+
+### hash
+
+## String
+
+### hashWithSHA256
+
+### hashWithMD5
 
 # Date Extensions
 
