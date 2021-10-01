@@ -1,4 +1,4 @@
-## Binary Extensions
+# Binary Extensions
 
 # Concurrent Extensions
 
