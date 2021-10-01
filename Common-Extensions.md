@@ -1,13 +1,13 @@
-* Binary Extensions
+# Binary Extensions
 
-* Concurrent Extensions
+# Concurrent Extensions
 
-* Crypto Extensions
+# Crypto Extensions
 
-* Date Extensions
+# Date Extensions
 
-* Hex Extensions
+# Hex Extensions
 
-* Optional Extensions
+# Optional Extensions
 
-* String Extensions
+# String Extensions
